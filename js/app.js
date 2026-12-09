@@ -307,6 +307,7 @@
   let lastFocus = null;
   function openCart() {
     if (menuOpen) setMenu(false);
+    $("#toast").classList.remove("on");   // the item is visible in the cart, no need for the message
     lastFocus = document.activeElement;
     scrim.hidden = false;
     requestAnimationFrame(() => { scrim.classList.add("on"); cartEl.classList.add("on"); });
