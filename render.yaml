@@ -1,11 +1,9 @@
-# Render Blueprint: one free Node web service that serves the site.
-# Render reads this file when you choose "New → Blueprint" and pick this repository.
+# Render Blueprint: the site runs as a free Static Site.
+# A Static Site never sleeps and does not use the 750 free instance hours,
+# so UptimeRobot is only needed for down alerts, not to keep it awake.
 services:
   - type: web
-    name: ritm-zozh
-    runtime: node
-    plan: free
-    buildCommand: npm install
-    startCommand: node server.js
-    healthCheckPath: /healthz
-    autoDeploy: true
+    name: ritm-zozh-site
+    runtime: static
+    buildCommand: echo "static site, no build"
+    staticPublishPath: ./

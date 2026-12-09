@@ -2,6 +2,16 @@
 
 Bu yo'riqnoma bosqichma-bosqich. Har bir qadamni tartib bilan bajaring, keyingisiga o'tishdan oldin natijani tekshiring.
 
+> **Hozirgi holat (2026-yil 9-dekabr):** sayt Render'da **Static Site** sifatida ishlaydi:
+> **https://ritm-zozh-site.onrender.com**
+>
+> - Static Site **uxlamaydi** va oyiga beriladigan 750 bepul soatni **sarflamaydi**.
+> - Eski Web Service `ritm-zozh` **o'chirildi** (ritm-zozh.onrender.com manzili endi ishlamaydi).
+> - UptimeRobot monitori («Ritm sayti») yangi manzilga ulangan — endi u saytni uyg'otish uchun emas, faqat sayt ishlamay qolsa **xabar berish** uchun.
+> - Yangi sayt uchun Render'da sozlamalar: **New + → Static Site**, Build Command: `echo "static site, no build"`, Publish Directory: `./`.
+>
+> Quyidagi 4–6-qadamlar dastlabki (Web Service) variantni tasvirlaydi; ular endi faqat ma'lumot uchun.
+
 ---
 
 ## 0-qadam. Kerakli hisoblar
