@@ -189,7 +189,7 @@ body:not(.is-loading) .hero-bg img { transform: scale(1.02); }
 .day-lead { margin-top: 14px; color: var(--muted); max-width: 40ch; }
 .day-list { list-style: none; padding: 0; margin: 28px 0 0; display: grid; gap: 2px; }
 .day-list li { display: grid; grid-template-columns: 96px 1fr; gap: 4px 16px; padding: 9px 14px; border-radius: 14px; color: var(--muted); transition: background .5s var(--ease), color .4s; }
-.day-list time { font-variant-numeric: tabular-nums; font-size: .9rem; }
+.day-list time { font-variant-numeric: tabular-nums; font-size: .9rem; white-space: nowrap; }
 .day-list b { font-weight: 500; }
 .day-list .tip { grid-column: 2; font-size: .9rem; line-height: 1.45; max-height: 0; overflow: hidden; opacity: 0; transition: max-height .6s var(--ease), opacity .5s; }
 .day-list li.is-past { color: var(--pine); }
@@ -212,6 +212,29 @@ body:not(.is-loading) .hero-bg img { transform: scale(1.02); }
   .phone { width: 290px; padding: 10px; }
   .phone-top { padding: 4px 8px 8px; }
   .msg.photo img { aspect-ratio: 16/10; }
+}
+/* very short desktop windows (small laptops, browser with toolbars, zoomed pages) */
+@media (max-height: 640px) and (min-width: 901px) {
+  .scene-stage { padding: 72px 0 26px; }
+  .scene-progress { bottom: 12px; }
+  .day-grid, .bot-grid { gap: 40px; }
+  .day-copy h2, .bot-copy h2 { font-size: 1.9rem; }
+  .day-list { margin-top: 10px; gap: 0; }
+  .day-list li { padding: 3px 12px; font-size: .92rem; grid-template-columns: 104px 1fr; }
+  .day-list li.is-on .tip { max-height: 2.8em; font-size: .84rem; }
+  .day .dial-wrap { width: min(100%, 520px, calc(100svh - 110px)); }
+  .dial-tip { display: none; }
+  .bot-lead { display: none; }
+  .bot-steps { margin: 14px 0 18px; gap: 8px; font-size: .95rem; }
+  .bot-steps li::before { width: 28px; height: 28px; }
+  .bot-copy .btn { padding: 12px 22px; }
+  .phone { width: 260px; padding: 8px; border-radius: 30px; }
+  .phone-top { padding: 2px 6px 6px; font-size: .82rem; }
+  .phone-avatar { width: 30px; height: 30px; font-size: .95rem; }
+  .phone .chat { min-height: 0; height: calc(100svh - 190px); padding: 8px 6px 6px; gap: 6px; border-radius: 22px; overflow: hidden; }
+  .msg { padding: 7px 11px; font-size: .82rem; }
+  .msg.photo img { aspect-ratio: 16/9; }
+  .kcal { font-size: 1.3rem; }
 }
 .dial-wrap { position: relative; width: min(100%, 520px); margin-inline: auto; aspect-ratio: 1; }
 .dial { width: 100%; height: 100%; overflow: visible; }
