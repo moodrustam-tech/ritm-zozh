@@ -1,0 +1,13 @@
+{
+  "name": "ritm-zozh",
+  "version": "1.0.0",
+  "description": "Ritm — healthy lifestyle site (RU / EN / UZ)",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
