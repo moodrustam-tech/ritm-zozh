@@ -476,6 +476,8 @@ section { padding: 104px 0; }
   transition: opacity .3s, transform .3s var(--ease); pointer-events: none; max-width: calc(100% - 40px);
 }
 .toast.on { opacity: 1; transform: translate(-50%, 0); }
+/* while the cart is open, show messages at the top so they never cover the total and the checkout button */
+.cart.on ~ .toast { bottom: auto; top: 84px; }
 
 /* ===== Living photos ===== */
 .pillar-media, .product-media, .article-media, .msg.photo {
@@ -661,7 +663,7 @@ body.is-loading { overflow: hidden; }
   .quiz-card { padding: 26px 22px; }
   .header-inner { gap: 8px; height: 68px; }
   .header-actions { gap: 6px; }
-  .lang button { padding: 6px 7px; font-size: .76rem; }
+  .lang button { min-height: 38px; min-width: 36px; padding: 0 8px; font-size: .8rem; }
   .logo { font-size: 1.45rem; gap: 8px; }
   .logo svg { width: 26px; height: 26px; }
   .menu-pill { padding: 0 6px; gap: 0; }
@@ -670,6 +672,8 @@ body.is-loading { overflow: hidden; }
   .cat-grid { gap: 12px; }
   .cat:nth-child(2n) { margin-top: 32px; }
   .cat-text { left: 14px; right: 14px; bottom: 14px; }
+  .cat-title { font-size: 1.3rem; line-height: 1.1; text-shadow: 0 1px 12px rgba(20,30,26,.5); }
+  .cat::before { background: linear-gradient(0deg, rgba(20,30,26,.9) 0%, rgba(20,30,26,.45) 45%, rgba(20,30,26,0) 75%); }
   .cat-arrow { display: none; }
   .car-track { grid-auto-columns: 72%; }
   .hero-proof { gap: 12px 26px; margin-top: 36px; }
